@@ -1,0 +1,36 @@
+[
+  {
+    "id": "bulletin",
+    "scopes": [
+      "public"
+    ],
+    "formats": [
+      "plain",
+      "rich"
+    ],
+    "allows_placeholder": true
+  },
+  {
+    "id": "archive",
+    "scopes": [
+      "public",
+      "staff"
+    ],
+    "formats": [
+      "plain",
+      "rich",
+      "asset"
+    ],
+    "allows_placeholder": true
+  },
+  {
+    "id": "ticker",
+    "scopes": [
+      "public"
+    ],
+    "formats": [
+      "plain"
+    ],
+    "allows_placeholder": false
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "paste",
+    "target": "bulletin",
+    "revision": 1,
+    "format_reads": [
+      "rich",
+      "plain"
+    ]
+  },
+  {
+    "id": "stage-only",
+    "target": "bulletin",
+    "prepared": "rich",
+    "without_commit": true
+  },
+  {
+    "id": "restrict-asset",
+    "asset": "map-card",
+    "scope": "staff",
+    "at": 11
+  },
+  {
+    "id": "same-source",
+    "target": "archive",
+    "revision": 1,
+    "format_reads": [
+      "asset",
+      "rich"
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "source-1",
+    "revision": 1,
+    "parts": [
+      {
+        "id": "route",
+        "scope": "public",
+        "plain": "North gate walk",
+        "rich": "<b>North gate walk</b>"
+      },
+      {
+        "id": "phone",
+        "scope": "staff",
+        "plain": "synthetic contact 0100",
+        "rich": "<em>synthetic contact 0100</em>"
+      },
+      {
+        "id": "diagram",
+        "scope": "public",
+        "plain": "Gate map",
+        "asset": "map-card"
+      }
+    ]
+  },
+  {
+    "id": "source-2",
+    "revision": 2,
+    "replace": "route",
+    "plain": "West gate walk",
+    "rich": "<b>West gate walk</b>"
+  },
+  {
+    "id": "map-card",
+    "scope": "public",
+    "media": "text/plain",
+    "content": "Gate sketch north"
+  }
+]
